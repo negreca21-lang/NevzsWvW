@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.24.1"
+    "version": "3.25.0"
   },
   "entries": [
+    {
+      "id": "20261127-220916-nuoc",
+      "title": "Illusionsgodx",
+      "commanders": [
+        "Illusionsgodx"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-11-27T14:09:16.000Z",
+      "dateEnd": "2026-11-27T15:00:49.088Z",
+      "dateLabel": "27/11/2026, 22:09:16 - 27/11/2026, 23:00:49",
+      "url": "https://negreca21-lang.github.io/NevzsWvW/?report=20261127-220916-nuoc",
+      "publishedBy": "negreca21-lang",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Edge of the Mists",
+            "value": 16,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 15
+      }
+    },
     {
       "id": "20261111-213057-0uu0",
       "title": "Illusionsgodx",
