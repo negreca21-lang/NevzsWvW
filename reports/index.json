@@ -5,9 +5,44 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261209-213211-0q43",
+      "title": "Carvis Onachrono, Carvista",
+      "commanders": [
+        "Carvis Onachrono",
+        "Carvista"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-09T13:32:11.000Z",
+      "dateEnd": "2026-12-09T14:32:59.431Z",
+      "dateLabel": "09/12/2026, 21:32:11 - 09/12/2026, 22:32:59",
+      "url": "https://negreca21-lang.github.io/NevzsWvW/?report=20261209-213211-0q43",
+      "publishedBy": "negreca21-lang",
+      "summary": {
+        "borderlandsPct": 0.043478260869565216,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 36
+      }
+    },
     {
       "id": "20261127-220916-tp98",
       "title": "Illusionsgodx",
