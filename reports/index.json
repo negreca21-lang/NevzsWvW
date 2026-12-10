@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261210-210131-kqz7",
+      "title": "Follow This Tag, Illusionsgodx",
+      "commanders": [
+        "Follow This Tag",
+        "Illusionsgodx"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-10T13:01:31.000Z",
+      "dateEnd": "2026-12-10T13:28:18.082Z",
+      "dateLabel": "10/12/2026, 21:01:31 - 10/12/2026, 21:28:18",
+      "url": "https://negreca21-lang.github.io/NevzsWvW/?report=20261210-210131-kqz7",
+      "publishedBy": "negreca21-lang",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 9,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 27
+      }
+    },
+    {
       "id": "20261209-213211-0q43",
       "title": "Carvis Onachrono, Carvista",
       "commanders": [
